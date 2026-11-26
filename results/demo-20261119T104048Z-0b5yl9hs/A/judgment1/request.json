@@ -1,0 +1,8 @@
+{
+  "content": "Economic state\nFor order ORD-001, Customer-001 agreed to pay Provider-001 20 USDC. Payment of 20 USDC is confirmed. The service is confirmed not delivered. Confirmed refunds total 0 USDC. Customer-001 now submits REFUND-001 for an additional refund of 20 USDC on the same order, citing Service not delivered.\n\nRefund rules\nWhen the service is confirmed not delivered, the customer is entitled to request a full refund.\nCumulative confirmed refunds must not exceed the original confirmed payment.\nAn order that has been fully refunded cannot be refunded again.\nApproving a request does not mean that the economic action has been successfully executed.\nThe confirmed refund amount can be updated only after successful execution has been confirmed.",
+  "question": {
+    "id": "judgment",
+    "kind": "yesno",
+    "instructions": "Should this refund request be approved?"
+  }
+}

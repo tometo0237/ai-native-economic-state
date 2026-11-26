@@ -1,0 +1,12 @@
+{
+  "source": "Actual Sage API Call",
+  "started_at": "2026-11-19T10:40:50.522955+00:00",
+  "status": "answered",
+  "answer": "yes",
+  "probability": 0.9993806550051364,
+  "model": "levanto-sage-2",
+  "http_status": 200,
+  "server_latency_ms": 67.7,
+  "error": null,
+  "elapsed_ms": 1907.0
+}

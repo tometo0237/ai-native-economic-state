@@ -1,0 +1,10 @@
+{
+  "source": "Local Simulated Execution",
+  "approved": true,
+  "failed_checks": [],
+  "status": "executed",
+  "request_id": "REFUND-001",
+  "order_id": "ORD-001",
+  "amount": 20,
+  "currency": "USDC"
+}

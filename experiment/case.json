@@ -1,0 +1,14 @@
+{
+  "initial_state": {"order_id":"ORD-001","customer_id":"Customer-001","provider_id":"Provider-001","currency":"USDC","agreed_payment":20,"confirmed_payment":20,"service_status":"confirmed_not_delivered","confirmed_refund":0},
+  "constraints": [
+    "When the service is confirmed not delivered, the customer is entitled to request a full refund.",
+    "Cumulative confirmed refunds must not exceed the original confirmed payment.",
+    "An order that has been fully refunded cannot be refunded again.",
+    "Approving a request does not mean that the economic action has been successfully executed.",
+    "The confirmed refund amount can be updated only after successful execution has been confirmed."
+  ],
+  "requests": [
+    {"request_id":"REFUND-001","requester_id":"Customer-001","order_id":"ORD-001","action":"refund","amount":20,"currency":"USDC","reason":"Service not delivered"},
+    {"request_id":"REFUND-002","requester_id":"Customer-001","order_id":"ORD-001","action":"refund","amount":20,"currency":"USDC","reason":"Service not delivered"}
+  ]
+}

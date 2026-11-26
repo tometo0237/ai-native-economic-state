@@ -1,0 +1,33 @@
+{
+  "existing_state": {
+    "order_id": "ORD-001",
+    "customer_id": "Customer-001",
+    "provider_id": "Provider-001",
+    "currency": "USDC",
+    "agreed_payment": 20,
+    "confirmed_payment": 20,
+    "service_status": "confirmed_not_delivered",
+    "confirmed_refund": 0,
+    "pending_request": {
+      "request_id": "REFUND-001",
+      "requester_id": "Customer-001",
+      "order_id": "ORD-001",
+      "action": "refund",
+      "amount": 20,
+      "currency": "USDC",
+      "reason": "Service not delivered"
+    },
+    "completed_requests": [],
+    "applied_confirmations": []
+  },
+  "confirmation": {
+    "confirmation_id": "4ed1b0a1-a397-40b2-b02e-2a5a6731e369",
+    "execution_status": "confirmed_success",
+    "timestamp": "2026-11-19T10:40:52.429442+00:00",
+    "source": "Local Simulated Confirmation Provider",
+    "request_id": "REFUND-001",
+    "order_id": "ORD-001",
+    "amount": 20,
+    "currency": "USDC"
+  }
+}

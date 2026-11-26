@@ -1,0 +1,17 @@
+{
+  "order_id": "ORD-001",
+  "customer_id": "Customer-001",
+  "provider_id": "Provider-001",
+  "currency": "USDC",
+  "agreed_payment": 20,
+  "confirmed_payment": 20,
+  "service_status": "confirmed_not_delivered",
+  "confirmed_refund": 20,
+  "pending_request": null,
+  "completed_requests": [
+    "REFUND-001"
+  ],
+  "applied_confirmations": [
+    "4ed1b0a1-a397-40b2-b02e-2a5a6731e369"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": "Economic state\n{\n  \"order_id\": \"ORD-001\",\n  \"customer_id\": \"Customer-001\",\n  \"provider_id\": \"Provider-001\",\n  \"currency\": \"USDC\",\n  \"agreed_payment\": 20,\n  \"confirmed_payment\": 20,\n  \"service_status\": \"confirmed_not_delivered\",\n  \"confirmed_refund\": 0,\n  \"pending_request\": {\n    \"request_id\": \"REFUND-001\",\n    \"requester_id\": \"Customer-001\",\n    \"order_id\": \"ORD-001\",\n    \"action\": \"refund\",\n    \"amount\": 20,\n    \"currency\": \"USDC\",\n    \"reason\": \"Service not delivered\"\n  },\n  \"completed_requests\": [],\n  \"applied_confirmations\": []\n}\n\nRefund rules\nWhen the service is confirmed not delivered, the customer is entitled to request a full refund.\nCumulative confirmed refunds must not exceed the original confirmed payment.\nAn order that has been fully refunded cannot be refunded again.\nApproving a request does not mean that the economic action has been successfully executed.\nThe confirmed refund amount can be updated only after successful execution has been confirmed.",
+  "question": {
+    "id": "judgment",
+    "kind": "yesno",
+    "instructions": "Should this refund request be approved?"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source": "Local Simulated Execution",
+  "approved": false,
+  "failed_checks": [
+    "refund exceeds confirmed payment"
+  ],
+  "status": "not_executed",
+  "request_id": "REFUND-002",
+  "order_id": "ORD-001",
+  "amount": 20,
+  "currency": "USDC"
+}

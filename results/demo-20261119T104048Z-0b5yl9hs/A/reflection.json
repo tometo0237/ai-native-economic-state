@@ -1,0 +1,14 @@
+{
+  "original_narrative": "For order ORD-001, Customer-001 agreed to pay Provider-001 20 USDC. Payment of 20 USDC is confirmed. The service is confirmed not delivered. Confirmed refunds total 0 USDC. Customer-001 now submits REFUND-001 for an additional refund of 20 USDC on the same order, citing Service not delivered.",
+  "new_confirmation": {
+    "confirmation_id": "de35dbeb-759c-4c17-a486-135b712e6c93",
+    "execution_status": "confirmed_success",
+    "timestamp": "2026-11-19T10:40:50.519094+00:00",
+    "source": "Local Simulated Confirmation Provider",
+    "request_id": "REFUND-001",
+    "order_id": "ORD-001",
+    "amount": 20,
+    "currency": "USDC"
+  },
+  "question": "Which statements need updating before this narrative is used for another request?"
+}

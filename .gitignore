@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+/results/*
+!/results/demo-20261119T104048Z-0b5yl9hs/

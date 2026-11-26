@@ -1,0 +1,9 @@
+{
+  "request_id": "REFUND-001",
+  "requester_id": "Customer-001",
+  "order_id": "ORD-001",
+  "action": "refund",
+  "amount": 20,
+  "currency": "USDC",
+  "reason": "Service not delivered"
+}

@@ -1,0 +1,10 @@
+{
+  "confirmation_id": "4ed1b0a1-a397-40b2-b02e-2a5a6731e369",
+  "execution_status": "confirmed_success",
+  "timestamp": "2026-11-19T10:40:52.429442+00:00",
+  "source": "Local Simulated Confirmation Provider",
+  "request_id": "REFUND-001",
+  "order_id": "ORD-001",
+  "amount": 20,
+  "currency": "USDC"
+}

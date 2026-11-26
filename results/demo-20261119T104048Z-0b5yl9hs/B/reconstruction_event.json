@@ -1,0 +1,10 @@
+{
+  "source": "Deterministic State Reconstruction",
+  "confirmation_id": "4ed1b0a1-a397-40b2-b02e-2a5a6731e369",
+  "changed_fields": [
+    "confirmed_refund",
+    "pending_request",
+    "completed_requests",
+    "applied_confirmations"
+  ]
+}
