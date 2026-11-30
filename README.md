@@ -2,6 +2,8 @@
 
 *An AI Judgment Perspective*
 
+[Live Interactive Demo](https://tometo0237.github.io/ai-native-economic-state/demo/)
+
 ## 1. Overview
 
 AI agents are increasingly capable of making judgments and initiating economically meaningful actions.
